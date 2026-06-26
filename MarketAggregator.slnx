@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ExchangeSimulator.Host/ExchangeSimulator.Host.csproj" />
+    <Project Path="src/MarketAggregator.Core/MarketAggregator.Core.csproj" />
+    <Project Path="src/MarketAggregator.Host/MarketAggregator.Host.csproj" />
+    <Project Path="src/MarketAggregator.Infrastructure/MarketAggregator.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MarketAggregator.Tests/MarketAggregator.Tests.csproj" />
+  </Folder>
+</Solution>

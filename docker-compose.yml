@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  simulators:
+    build:
+      context: .
+      dockerfile: Dockerfile.simulators
+    ports:
+      - "5001:5001"
+      - "5101:5101"
+      - "5102:5102"
+      - "5103:5103"
+
+  aggregator:
+    build:
+      context: .
+      dockerfile: Dockerfile.aggregator
+    ports:
+      - "5000:5000"
+    depends_on:
+      - simulators
+    environment:
+      - Aggregator__Exchanges__0__Url=ws://simulators:5101/
+      - Aggregator__Exchanges__1__Url=ws://simulators:5102/
+      - Aggregator__Exchanges__2__Url=ws://simulators:5103/
